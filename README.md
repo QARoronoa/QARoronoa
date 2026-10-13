@@ -29,6 +29,7 @@ Tests end-to-end rapides et robustes avec **Page Object Model**
 - [myShop-playwright](https://github.com/QARoronoa/myShop-playwright)
 - [orangeHRM](https://github.com/QARoronoa/orangeHRM)
 - [Demo Web Shop](https://github.com/QARoronoa/DemoWebShop_Playwright)
+- [Tool Shop](https://github.com/QARoronoa/ToolShop_playwright.git)
 
 ---
 

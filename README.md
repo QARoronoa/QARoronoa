@@ -25,13 +25,13 @@
 Une architecture en couches : **Pages, Flows et Fixtures**
 ➡️ Focus : réutilisabilité, lisibilité, maintenance simplifiée
 
-- [automationExercice-playwright]()
+- [automationExercice-playwright](https://github.com/QARoronoa/Automotion_Exercise_FlowModernPattern.git)
 
 ### 🧩 Playwright — Frameworks Classiques
 Tests end-to-end rapides et robustes avec **Page Object Model**  
 ➡️ Focus : UI testing, assertions visuelles, fiabilité cross-browser
 
-- [automationExercice-playwright](https://github.com/QARoronoa/Automotion_Exercise_FlowModernPattern.git)
+- [automationExercice-playwright]()
 - [myShop-playwright](https://github.com/QARoronoa/myShop-playwright)
 - [orangeHRM](https://github.com/QARoronoa/orangeHRM)
 - [Demo Web Shop](https://github.com/QARoronoa/DemoWebShop_Playwright)
